@@ -1,16 +1,37 @@
-# React + Vite
+✅ Task Management Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and user-friendly task management web application built using React and Context API. The app allows users to create, manage, and track tasks efficiently with support for task filtering and persistent storage.
 
-Currently, two official plugins are available:
+📌 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Add new tasks with instant validation
 
-## React Compiler
+Mark tasks as Active or Completed
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Filter tasks by All / Active / Completed status
 
-## Expanding the ESLint configuration
+Delete tasks easily
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Persist tasks using localStorage
+
+Responsive and clean user interface
+
+🧠 How It Works
+
+Global state is managed using React Context API combined with useReducer
+
+Tasks are stored in a single source of truth and filtered at render time
+
+Application state is persisted in the browser using localStorage
+
+UI updates are predictable and performant due to reducer-based state handling
+
+🛠 Tech Stack
+
+React
+
+JavaScript (ES6+)
+
+Context API
+
+CSS (modern responsive styling)
